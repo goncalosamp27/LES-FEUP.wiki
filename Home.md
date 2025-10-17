@@ -20,6 +20,15 @@
 <p align="center"><i>Figure 1 — Domain Model Overview</i></p>
 
 ---
+# Technologies
+
+| Layer                        | Technology                                     | 
+|------------------------------|------------------------------------------------|
+| **Frontend & Backend**       | Blazor Server (.NET 9)                         | 
+| **Runtime Hosting**          | Azure App Service                              | 
+| **Database**                 | PostgreSQL                                     |  
+| **CI/CD**                    | GitHub Actions                                 | 
+
 
 # User Stories
 
