@@ -1,14 +1,3 @@
-<style>
-/* Evita o salto quando as imagens carregam */
-img {
-  aspect-ratio: 16 / 9;
-  width: 100%;
-  height: auto;
-  display: block;
-  margin-bottom: 20px;
-}
-</style>
-
 <a id="create-match"></a>
 ## Create Match
 <img src="https://github.com/user-attachments/assets/634f1751-17c5-4940-bb49-ee62200f4139" alt="Create Match">
