@@ -24,12 +24,9 @@ On top of that, we made data privacy a priority by adding options for account de
 
 #### Planned (Start of Sprint)
 <img width="1618" height="848" alt="iteration1start" src="https://github.com/user-attachments/assets/3cf8850e-e30e-4957-8d48-fcea5396f90e" />
-Screenshot of the project board at the beginning of the sprint showing planned features
 
 #### Developed (End of Sprint)
 <img width="1622" height="848" alt="iteration1end" src="https://github.com/user-attachments/assets/ae99e082-a0e4-43c8-9c1d-88ee7d10e6cc" />
-Screenshot of the project board at the end of the sprint showing completed work
-
 
 ### Deliverables
 
