@@ -26,9 +26,39 @@
 |------------------------------|------------------------------------------------|
 | **Frontend & Backend**       | Blazor Server (.NET 9)                         | 
 | **Runtime Hosting**          | Azure App Service                              | 
-| **Database**                 | PostgreSQL                                     |  
+| **Database**                 | PostgreSQL (Supabase)                          |  
+| **CI/CD**                    | GitHub Actions                                 | 
 | **CI/CD**                    | GitHub Actions                                 | 
 
+# Branching Strategy
+
+| Branch | Environment | Purpose |
+|---------|--------------|----------|
+| `main` | **Staging** | Used for integration and internal testing. Each push or merged PR triggers automatic deployment to the staging environment. |
+| `production` | **Production** | Contains stable, production-ready code. Tagged versions (`v*`) trigger a production deployment and create a GitHub Release. |
+
+---
+
+# CI/CD Flow Summary
+
+## **Develop branch (Staging)**
+
+Every push or merge into `main` runs:
+
+- Build & test (CI)  
+- Deployment to the **Azure App Service – Staging slot**
+
+---
+
+### **Production branch**
+
+The `production` branch is always stable.
+
+When a **version tag** (e.g., `v1.2.0`) is created on `production`:
+
+- CI builds and tests the code again  
+- CD deploys it to **Azure App Service – Production slot**
+- A **GitHub Release** is automatically generated with release notes and the build artifact
 
 # User Stories
 
