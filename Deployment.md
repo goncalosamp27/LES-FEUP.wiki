@@ -52,7 +52,7 @@ When a **version tag** (e.g., `v1.2.0`) is created on `production`:
 
 ## Related Documentation
 
-- [Home](Home.md) - Main documentation index
-- [Architecture](Architecture.md) - System architecture
-- [Sprint Reviews](Iteration-1.md) - Deployment history
+- [Home](Home) - Main documentation index
+- [Architecture](Architecture) - System architecture
+- [Sprint Reviews](Iteration-1) - Deployment history
 

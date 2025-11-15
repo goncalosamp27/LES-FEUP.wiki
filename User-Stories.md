@@ -53,7 +53,7 @@ Complete list of user stories organized by feature area.
 
 ## Related Documentation
 
-- [Home](Home.md) - Main documentation index
-- [Product Vision](Product-Vision.md) - Product vision and goals
-- [Sprint Reviews](Iteration-1.md) - Implementation progress
+- [Home](Home) - Main documentation index
+- [Product Vision](Product-Vision) - Product vision and goals
+- [Sprint Reviews](Iteration-1) - Implementation progress
 

@@ -184,7 +184,7 @@ MatchBy/
 
 ## Related Documentation
 
-- [Home](Home.md) - Main documentation index
-- [Database Schema](Database-Schema.md) - Database structure
-- [Deployment](Deployment.md) - Deployment and CI/CD
+- [Home](Home) - Main documentation index
+- [Database Schema](Database-Schema) - Database structure
+- [Deployment](Deployment) - Deployment and CI/CD
 

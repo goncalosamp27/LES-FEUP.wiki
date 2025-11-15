@@ -104,8 +104,8 @@ On top of that, we made data privacy a priority by adding options for account de
 
 ## Related Documentation
 
-- [Home](Home.md) - Main documentation index
-- [Product Vision](Product-Vision.md) - Product goals
-- [User Stories](User-Stories.md) - Feature requirements
-- [Architecture](Architecture.md) - System architecture
+- [Home](Home) - Main documentation index
+- [Product Vision](Product-Vision) - Product goals
+- [User Stories](User-Stories) - Feature requirements
+- [Architecture](Architecture) - System architecture
 

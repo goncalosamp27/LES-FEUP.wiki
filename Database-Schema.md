@@ -323,6 +323,6 @@ Seeders run automatically in Development environment.
 
 ## Related Documentation
 
-- [Home](Home.md) - Main documentation index
-- [Architecture](Architecture.md) - System architecture
+- [Home](Home) - Main documentation index
+- [Architecture](Architecture) - System architecture
 

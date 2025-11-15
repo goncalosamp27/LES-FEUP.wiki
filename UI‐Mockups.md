@@ -106,6 +106,6 @@ This page contains all UI mockups and design references for the MatchBy applicat
 
 ## Related Documentation
 
-- [Home](Home.md) - Main documentation index
-- [Product Vision](Product-Vision.md) - Product overview
-- [User Stories](User-Stories.md) - Feature requirements
+- [Home](Home) - Main documentation index
+- [Product Vision](Product-Vision) - Product overview
+- [User Stories](User-Stories) - Feature requirements

@@ -4,13 +4,13 @@ Welcome to the MatchBy documentation wiki. This is the main entry point for all 
 
 ## Quick Navigation
 
-- [Product Vision](Product-Vision.md) - Vision, target group, and business goals
-- [User Stories](User-Stories.md) - Complete list of user stories and requirements
-- [Architecture](Architecture.md) - System architecture and design patterns
-- [Database Schema](Database-Schema.md) - Database structure and relationships
-- [Deployment](Deployment.md) - CI/CD, branching strategy, and deployment
-- [UI Mockups](UI‐Mockups.md) - User interface designs
-- [Sprint Reviews](Iteration-1.md) - Sprint retrospectives and deliverables
+- [Product Vision](Product-Vision) - Vision, target group, and business goals
+- [User Stories](User-Stories) - Complete list of user stories and requirements
+- [Architecture](Architecture) - System architecture and design patterns
+- [Database Schema](Database-Schema) - Database structure and relationships
+- [Deployment](Deployment) - CI/CD, branching strategy, and deployment
+- [UI Mockups](UI‐Mockups) - User interface designs
+- [Sprint Reviews](Iteration-1) - Sprint retrospectives and deliverables
 
 ---
 

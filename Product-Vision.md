@@ -15,7 +15,7 @@
 
 ## Related Documentation
 
-- [Home](Home.md) - Main documentation index
-- [User Stories](User-Stories.md) - Feature requirements
-- [Architecture](Architecture.md) - System design
+- [Home](Home) - Main documentation index
+- [User Stories](User-Stories) - Feature requirements
+- [Architecture](Architecture) - System design
 
