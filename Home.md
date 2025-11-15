@@ -37,7 +37,7 @@
 | `main` | **Staging** | Used for integration and internal testing. Each push or merged PR triggers automatic deployment to the staging environment. |
 | `production` | **Production** | Contains stable, production-ready code. Tagged versions (`v*`) trigger a production deployment and create a GitHub Release. |
 
-## Deployment Links
+# Deployment Links
 
 | Environment | URL                                                |
 |-------------|----------------------------------------------------|
