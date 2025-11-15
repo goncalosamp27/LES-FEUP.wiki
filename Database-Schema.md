@@ -6,35 +6,147 @@ This document describes the database schema for the MatchBy application.
 
 The database uses **PostgreSQL** with Entity Framework Core as the ORM. The schema follows a relational model with proper foreign key relationships and indexes.
 
-## Core Tables
+## ASP.NET Identity Tables
 
-### ApplicationUser
+### AspNetUsers (ApplicationUser)
 
-Extends ASP.NET Core Identity's `IdentityUser` with additional properties.
+Main user table that extends ASP.NET Core Identity's `IdentityUser` with additional properties.
 
 | Column | Type | Description |
 |--------|------|-------------|
-| `Id` | string (PK) | User identifier (from Identity) |
-| `UserName` | string | Username (from Identity) |
-| `Email` | string | Email address (from Identity) |
-| `EmailConfirmed` | bool | Email confirmation status (from Identity) |
+| `Id` | string (PK) | User identifier |
+| `UserName` | string | Username |
+| `NormalizedUserName` | string | Normalized username (for case-insensitive lookups) |
+| `Email` | string | Email address |
+| `NormalizedEmail` | string | Normalized email (for case-insensitive lookups) |
+| `EmailConfirmed` | bool | Email confirmation status |
+| `PasswordHash` | string | Hashed password |
+| `SecurityStamp` | string | Security stamp for token validation |
+| `ConcurrencyStamp` | string | Concurrency token for optimistic locking |
+| `PhoneNumber` | string? | Phone number |
+| `PhoneNumberConfirmed` | bool | Phone number confirmation status |
+| `TwoFactorEnabled` | bool | Two-factor authentication enabled |
+| `LockoutEnd` | DateTime? | Lockout end timestamp |
+| `LockoutEnabled` | bool | Lockout enabled flag |
+| `AccessFailedCount` | int | Failed login attempt count |
 | `DisplayName` | string | User's display name |
-| `PreferredSports` | Sports[] | Array of preferred sports (stored as JSON) |
-| `BaseLocation` | Location? | User's base location (stored as JSON) |
+| `PreferredSports` | integer[] | Array of preferred sports (stored as PostgreSQL array) |
+| `BaseLocation_Latitude` | double? | Base location latitude |
+| `BaseLocation_Longitude` | double? | Base location longitude |
+| `BaseLocation_City` | string? | Base location city |
+| `BaseLocation_Country` | string? | Base location country |
 | `Bio` | string? | User biography |
 | `Rating` | float | Average player rating |
-| `Status` | AccountStatus | Account status (Active, Suspended, etc.) |
-| `ProfileImage` | FileStore? | Profile image information (stored as JSON) |
+| `Status` | integer | Account status (enum: AccountStatus) |
+| `ProfileImage_Url` | string? | Profile image URL |
+| `ProfileImage_ExpireDateTimeUtc` | DateTime? | Profile image expiration |
+| `ProfileImage_Key` | string? | S3 storage key |
+| `ProfileImage_FileCategory` | integer? | File category (enum) |
+| `ProfileImage_FileType` | integer? | File type (enum) |
+| `ProfileImage_CreatedAtUtc` | DateTime? | Profile image creation timestamp |
 | `CreatedAtUtc` | DateTime | Account creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
 | `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
 - One-to-Many: `Matches` (as Creator)
-- Many-to-Many: `Matches` (as Participant)
-- One-to-Many: `PlayerRatings` (as RatedUser)
-- One-to-Many: `PlayerRatings` (as Rater)
-- One-to-Many: `Friends` (as User or Friend)
+- Many-to-Many: `Matches` (as Participant via MatchParticipants)
+- One-to-Many: `PlayerRatings` (as Sender/SentById)
+- One-to-Many: `PlayerRatings` (as Receiver/ReceivedById)
+- One-to-Many: `Friends` (as Sender)
+- One-to-Many: `Friends` (as Receiver)
+- One-to-Many: `AspNetUserClaims`
+- One-to-Many: `AspNetUserLogins`
+- Many-to-Many: `AspNetRoles` (via AspNetUserRoles)
+- One-to-Many: `AspNetUserTokens`
+
+### AspNetRoles
+
+Role management table for ASP.NET Identity.
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `Id` | string (PK) | Role identifier |
+| `Name` | string | Role name |
+| `NormalizedName` | string | Normalized role name (for case-insensitive lookups) |
+| `ConcurrencyStamp` | string | Concurrency token for optimistic locking |
+
+**Relationships:**
+- One-to-Many: `AspNetRoleClaims`
+- Many-to-Many: `AspNetUsers` (via AspNetUserRoles)
+
+### AspNetRoleClaims
+
+Claims associated with roles.
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `Id` | integer (PK) | Claim identifier (auto-increment) |
+| `RoleId` | string (FK) | Role identifier |
+| `ClaimType` | string? | Claim type |
+| `ClaimValue` | string? | Claim value |
+
+**Relationships:**
+- Many-to-One: `AspNetRoles`
+
+### AspNetUserClaims
+
+Claims associated with users.
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `Id` | integer (PK) | Claim identifier (auto-increment) |
+| `UserId` | string (FK) | User identifier |
+| `ClaimType` | string? | Claim type |
+| `ClaimValue` | string? | Claim value |
+
+**Relationships:**
+- Many-to-One: `AspNetUsers`
+
+### AspNetUserLogins
+
+External login providers for users (e.g., Google, Facebook).
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `LoginProvider` | string (PK) | Login provider name |
+| `ProviderKey` | string (PK) | Provider-specific key |
+| `ProviderDisplayName` | string? | Display name for the provider |
+| `UserId` | string (FK) | User identifier |
+
+**Relationships:**
+- Many-to-One: `AspNetUsers`
+
+### AspNetUserRoles
+
+Junction table for user-role relationships (many-to-many).
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `UserId` | string (PK, FK) | User identifier |
+| `RoleId` | string (PK, FK) | Role identifier |
+
+**Relationships:**
+- Many-to-One: `AspNetUsers`
+- Many-to-One: `AspNetRoles`
+
+### AspNetUserTokens
+
+Authentication tokens for users (e.g., password reset tokens, 2FA tokens).
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `UserId` | string (PK, FK) | User identifier |
+| `LoginProvider` | string (PK) | Login provider name |
+| `Name` | string (PK) | Token name |
+| `Value` | string? | Token value |
+
+**Relationships:**
+- Many-to-One: `AspNetUsers`
+
+---
+
+## Application Tables
 
 ### Match
 
@@ -43,26 +155,30 @@ Represents a sports match/game.
 | Column | Type | Description |
 |--------|------|-------------|
 | `Id` | string (PK) | Match identifier |
-| `Location` | Location | Match location (stored as JSON) |
+| `Location_Latitude` | double | Match location latitude |
+| `Location_Longitude` | double | Match location longitude |
+| `Location_City` | string | Match location city |
+| `Location_Country` | string | Match location country |
 | `Address` | string | Physical address |
 | `MatchDateTimeUtc` | DateTime | Scheduled match date and time |
 | `Description` | string | Match description |
-| `minPlayers` | int | Minimum number of players required |
-| `maxPlayers` | int | Maximum number of players allowed |
-| `Sport` | Sports | Sport type (enum) |
-| `Status` | MatchStatus | Match status (Pending, Confirmed, Completed, etc.) |
-| `Privacy` | MatchPrivacy | Privacy level (Public, Private, etc.) |
+| `minPlayers` | integer | Minimum number of players required |
+| `maxPlayers` | integer | Maximum number of players allowed |
+| `Sport` | integer | Sport type (enum: Sports) |
+| `Status` | integer | Match status (enum: MatchStatus) |
+| `Privacy` | integer | Privacy level (enum: MatchPrivacy) |
 | `CreatorId` | string (FK) | User who created the match |
-| `ConversationId` | string? (FK) | Associated conversation/chat |
+| `ConversationId` | string? | Associated conversation/chat |
 | `CreatedAtUtc` | DateTime | Match creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
 | `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
-- Many-to-One: `ApplicationUser` (Creator)
-- Many-to-Many: `ApplicationUser` (Participants)
+- Many-to-One: `AspNetUsers` (Creator)
+- Many-to-Many: `AspNetUsers` (Participants via MatchParticipants)
 - One-to-One: `Conversation` (optional)
 - One-to-Many: `MatchInvite`
+- One-to-Many: `PlayerRatings`
 
 ### Team
 
@@ -72,33 +188,49 @@ Represents a team that can participate in matches.
 |--------|------|-------------|
 | `Id` | string (PK) | Team identifier |
 | `Name` | string | Team name |
-| `Description` | string? | Team description |
-| `Sport` | Sports | Primary sport (enum) |
-| `CreatorId` | string (FK) | User who created the team |
+| `Description` | string | Team description |
+| `OwnerId` | string (FK) | User who owns/created the team |
+| `ConversationId` | string? | Associated conversation/chat |
 | `CreatedAtUtc` | DateTime | Team creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
 | `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
-- Many-to-One: `ApplicationUser` (Creator)
-- Many-to-Many: `ApplicationUser` (Members)
+- Many-to-One: `AspNetUsers` (Owner)
+- Many-to-Many: `AspNetUsers` (Members via TeamMembers)
+- One-to-One: `Conversation` (optional)
 - One-to-Many: `TeamInvite`
 
 ### Conversation
 
-Represents a chat conversation (typically associated with a match).
+Represents a chat conversation (can be associated with a match, team, or be private).
 
 | Column | Type | Description |
 |--------|------|-------------|
 | `Id` | string (PK) | Conversation identifier |
+| `Type` | integer | Conversation type (enum: ConversationType - Private, Team, Match) |
+| `Title` | string? | Conversation title |
+| `Image_Url` | string? | Conversation image URL |
+| `Image_ExpireDateTimeUtc` | DateTime? | Image expiration |
+| `Image_Key` | string? | S3 storage key |
+| `Image_FileCategory` | integer? | File category (enum) |
+| `Image_FileType` | integer? | File type (enum) |
+| `Image_CreatedAtUtc` | DateTime? | Image creation timestamp |
+| `CreatorId` | string (FK) | User who created the conversation |
+| `TeamId` | string? (FK) | Associated team (if any) |
 | `MatchId` | string? (FK) | Associated match (if any) |
+| `LastMessageContent` | string? | Content of the last message |
+| `LastMessageAtUtc` | DateTime? | Timestamp of the last message |
 | `CreatedAtUtc` | DateTime | Conversation creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
+| `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
+- Many-to-One: `AspNetUsers` (Creator)
 - One-to-One: `Match` (optional)
+- One-to-One: `Team` (optional)
 - One-to-Many: `ChatMessage`
-- Many-to-Many: `ApplicationUser` (Participants)
+- Many-to-Many: `AspNetUsers` (Participants via ConversationParticipants)
 
 ### ChatMessage
 
@@ -107,19 +239,23 @@ Represents a message in a conversation.
 | Column | Type | Description |
 |--------|------|-------------|
 | `Id` | string (PK) | Message identifier |
-| `ConversationId` | string (FK) | Parent conversation |
+| `Content` | string? | Message content (nullable for location messages) |
 | `SenderId` | string (FK) | User who sent the message |
-| `Content` | string | Message content |
-| `MessageType` | MessageType | Message type (Text, Location, etc.) |
-| `Status` | MessageStatus | Message status (Sent, Delivered, Read) |
-| `Location` | Location? | Location data (if MessageType is Location) |
+| `Location_Latitude` | double? | Location latitude (if message type is Location) |
+| `Location_Longitude` | double? | Location longitude (if message type is Location) |
+| `Location_City` | string? | Location city |
+| `Location_Country` | string? | Location country |
+| `InviteUrl` | string? | Invitation URL (if message contains invite) |
+| `ReplyToMessageId` | string? (FK) | ID of message being replied to |
+| `ConversationId` | string (FK) | Parent conversation |
 | `CreatedAtUtc` | DateTime | Message creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
 | `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
 - Many-to-One: `Conversation`
-- Many-to-One: `ApplicationUser` (Sender)
+- Many-to-One: `AspNetUsers` (Sender)
+- Many-to-One: `ChatMessage` (ReplyToMessage - self-referencing)
 
 ### Friend
 
@@ -128,15 +264,15 @@ Represents a friendship relationship between users.
 | Column | Type | Description |
 |--------|------|-------------|
 | `Id` | string (PK) | Friendship identifier |
-| `UserId` | string (FK) | First user in the friendship |
-| `FriendId` | string (FK) | Second user in the friendship |
-| `Status` | FriendStatus | Friendship status (Pending, Accepted, etc.) |
+| `SenderId` | string (FK) | User who sent the friend request |
+| `ReceiverId` | string (FK) | User who received the friend request |
 | `CreatedAtUtc` | DateTime | Friendship creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
+| `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
-- Many-to-One: `ApplicationUser` (User)
-- Many-to-One: `ApplicationUser` (Friend)
+- Many-to-One: `AspNetUsers` (Sender)
+- Many-to-One: `AspNetUsers` (Receiver)
 
 ### PlayerRating
 
@@ -145,17 +281,18 @@ Represents a rating given by one user to another.
 | Column | Type | Description |
 |--------|------|-------------|
 | `Id` | string (PK) | Rating identifier |
-| `RaterId` | string (FK) | User who gave the rating |
-| `RatedUserId` | string (FK) | User who received the rating |
-| `MatchId` | string? (FK) | Associated match (if any) |
-| `Rating` | int | Rating value (typically 1-5) |
-| `Comment` | string? | Optional comment |
+| `SentById` | string (FK) | User who gave the rating |
+| `ReceivedById` | string (FK) | User who received the rating |
+| `MatchId` | string (FK) | Associated match |
+| `Rating` | float | Rating value (typically 1-5) |
 | `CreatedAtUtc` | DateTime | Rating creation timestamp |
+| `UpdatedAtUtc` | DateTime? | Last update timestamp |
+| `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
-- Many-to-One: `ApplicationUser` (Rater)
-- Many-to-One: `ApplicationUser` (RatedUser)
-- Many-to-One: `Match` (optional)
+- Many-to-One: `AspNetUsers` (SentBy)
+- Many-to-One: `AspNetUsers` (ReceivedBy)
+- Many-to-One: `Match`
 
 ### MatchInvite
 
@@ -165,16 +302,17 @@ Represents an invitation to join a match.
 |--------|------|-------------|
 | `Id` | string (PK) | Invitation identifier |
 | `MatchId` | string (FK) | Target match |
-| `InviterId` | string (FK) | User who sent the invitation |
-| `InviteeId` | string (FK) | User who received the invitation |
-| `Status` | InviteStatus | Invitation status (Pending, Accepted, Declined) |
+| `Content` | string | Invitation message content |
+| `SenderId` | string (FK) | User who sent the invitation |
+| `ReceiverId` | string (FK) | User who received the invitation |
 | `CreatedAtUtc` | DateTime | Invitation creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
+| `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
 - Many-to-One: `Match`
-- Many-to-One: `ApplicationUser` (Inviter)
-- Many-to-One: `ApplicationUser` (Invitee)
+- Many-to-One: `AspNetUsers` (Sender)
+- Many-to-One: `AspNetUsers` (Receiver)
 
 ### TeamInvite
 
@@ -184,16 +322,17 @@ Represents an invitation to join a team.
 |--------|------|-------------|
 | `Id` | string (PK) | Invitation identifier |
 | `TeamId` | string (FK) | Target team |
-| `InviterId` | string (FK) | User who sent the invitation |
-| `InviteeId` | string (FK) | User who received the invitation |
-| `Status` | InviteStatus | Invitation status (Pending, Accepted, Declined) |
+| `Content` | string | Invitation message content |
+| `SenderId` | string (FK) | User who sent the invitation |
+| `ReceiverId` | string (FK) | User who received the invitation |
 | `CreatedAtUtc` | DateTime | Invitation creation timestamp |
 | `UpdatedAtUtc` | DateTime? | Last update timestamp |
+| `DeletedAtUtc` | DateTime? | Soft delete timestamp |
 
 **Relationships:**
 - Many-to-One: `Team`
-- Many-to-One: `ApplicationUser` (Inviter)
-- Many-to-One: `ApplicationUser` (Invitee)
+- Many-to-One: `AspNetUsers` (Sender)
+- Many-to-One: `AspNetUsers` (Receiver)
 
 ## Enumerations
 
@@ -268,29 +407,84 @@ Represents an invitation to join a team.
 }
 ```
 
+## Junction Tables
+
+### MatchParticipants
+
+Junction table for many-to-many relationship between Matches and Users (participants).
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `MatchId` | string (PK, FK) | Match identifier |
+| `ParticipantsId` | string (PK, FK) | User identifier |
+
+### TeamMembers
+
+Junction table for many-to-many relationship between Teams and Users (members).
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `MembersId` | string (PK, FK) | User identifier |
+| `TeamId` | string (PK, FK) | Team identifier |
+
+### ConversationParticipants
+
+Junction table for many-to-many relationship between Conversations and Users (participants).
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `ConversationId` | string (PK, FK) | Conversation identifier |
+| `ParticipantsId` | string (PK, FK) | User identifier |
+
+---
+
 ## Indexes
 
 The following indexes are created automatically by Entity Framework Core:
-- Primary keys on all tables
-- Foreign key indexes
-- Unique constraints (e.g., Email in ApplicationUser)
 
-Additional indexes may be added for:
-- `Match.MatchDateTimeUtc` (for date range queries)
-- `Match.Sport` (for sport filtering)
-- `Match.Status` (for status filtering)
-- `ChatMessage.ConversationId` (for conversation queries)
-- `ChatMessage.CreatedAtUtc` (for message ordering)
+### Primary Keys
+- All tables have primary key indexes
+
+### Foreign Key Indexes
+- `IX_AspNetRoleClaims_RoleId` on AspNetRoleClaims
+- `IX_AspNetUserClaims_UserId` on AspNetUserClaims
+- `IX_AspNetUserLogins_UserId` on AspNetUserLogins
+- `IX_AspNetUserRoles_RoleId` on AspNetUserRoles
+- `IX_Matches_CreatorId` on Matches
+- `IX_MatchInvites_MatchId`, `IX_MatchInvites_SenderId`, `IX_MatchInvites_ReceiverId` on MatchInvites
+- `IX_MatchParticipants_ParticipantsId` on MatchParticipants
+- `IX_PlayerRatings_MatchId`, `IX_PlayerRatings_SentById`, `IX_PlayerRatings_ReceivedById` on PlayerRatings
+- `IX_Teams_OwnerId` on Teams
+- `IX_TeamInvites_TeamId`, `IX_TeamInvites_SenderId`, `IX_TeamInvites_ReceiverId` on TeamInvites
+- `IX_TeamMembers_TeamId` on TeamMembers
+- `IX_Friends_SenderId_ReceiverId`, `IX_Friends_ReceiverId` on Friends
+- `IX_Conversations_CreatorId`, `IX_Conversations_MatchId`, `IX_Conversations_TeamId` on Conversations
+- `IX_ConversationParticipants_ParticipantsId` on ConversationParticipants
+- `IX_ChatMessages_ConversationId`, `IX_ChatMessages_SenderId`, `IX_ChatMessages_ReplyToMessageId` on ChatMessages
+
+### Unique Indexes
+- `RoleNameIndex` on AspNetRoles (NormalizedName)
+- `UserNameIndex` on AspNetUsers (NormalizedUserName)
+- `IX_AspNetUsers_Email` on AspNetUsers (Email)
+- `IX_AspNetUsers_UserName` on AspNetUsers (UserName)
+- `IX_Conversations_MatchId` (unique) on Conversations
+- `IX_Conversations_TeamId` (unique) on Conversations
+- `IX_Friends_SenderId_ReceiverId` (unique) on Friends
 
 ## Soft Deletes
 
 Several tables implement soft deletes using `DeletedAtUtc`:
-- `ApplicationUser`
-- `Match`
-- `Team`
-- `ChatMessage`
+- `AspNetUsers` (ApplicationUser)
+- `Matches`
+- `Teams`
+- `ChatMessages`
+- `Friends`
+- `MatchInvites`
+- `TeamInvites`
+- `PlayerRatings`
+- `Conversations`
 
-Soft-deleted records are not physically removed but marked with a deletion timestamp.
+Soft-deleted records are not physically removed but marked with a deletion timestamp. Queries should filter out soft-deleted records using `WHERE DeletedAtUtc IS NULL`.
 
 ## Migrations
 
