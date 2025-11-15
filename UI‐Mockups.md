@@ -1,3 +1,31 @@
+# UI Mockups
+
+This page contains all UI mockups and design references for the MatchBy application.
+
+## Table of Contents
+
+- [Create Match](#create-match)
+- [Match Page](#match-page)
+- [Home Page](#home-page)
+- [Join Team](#join-team)
+- [Login Page](#login-page)
+- [Join Match (Over)](#join-match-over)
+- [Join Match](#join-match)
+- [Some Matches](#some-matches)
+- [Notifications](#notifications)
+- [Profile Page](#profile-page)
+- [Register Page](#register-page)
+- [Search For Matches](#search-for-matches)
+- [Manage Team Members - Creator](#manage-team-members-creator)
+- [Manage Team Members - Player](#manage-team-members-player)
+- [Match Participants Rating](#match-participants-rating)
+- [Team Creation](#team-creation)
+- [Teams](#teams)
+- [Your Match](#your-match)
+- [Your Team](#your-team)
+
+---
+
 <a id="create-match"></a>
 ## Create Match
 <img src="https://github.com/user-attachments/assets/634f1751-17c5-4940-bb49-ee62200f4139" alt="Create Match">
@@ -68,8 +96,16 @@
 
 <a id="your-match"></a>
 ## Your Match
-<img src="https://github.com/user-attachments/assets/68b6f0bd-7d04-42c8-a9d6-0155f12764bb" alt="Your Match">
+<img src="https://github.com/user-attachments/assets/68b6f0bd-7d04-42c8-a9d6-015f12764bb" alt="Your Match">
 
 <a id="your-team"></a>
 ## Your Team
 <img src="https://github.com/user-attachments/assets/7ec0f39e-c70d-445a-b772-0c295c163277" alt="Your Team">
+
+---
+
+## Related Documentation
+
+- [Home](Home.md) - Main documentation index
+- [Product Vision](Product-Vision.md) - Product overview
+- [User Stories](User-Stories.md) - Feature requirements
