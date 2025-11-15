@@ -37,6 +37,13 @@
 | `main` | **Staging** | Used for integration and internal testing. Each push or merged PR triggers automatic deployment to the staging environment. |
 | `production` | **Production** | Contains stable, production-ready code. Tagged versions (`v*`) trigger a production deployment and create a GitHub Release. |
 
+## Deployment Links
+
+| Environment | URL                                                |
+|-------------|----------------------------------------------------|
+| **Staging** |  https://matchby-d4eweaajaffthmh6.italynorth-01.azurewebsites.net   |
+| **Production** | https://matchby.me/        |
+
 ---
 
 # CI/CD Flow Summary
