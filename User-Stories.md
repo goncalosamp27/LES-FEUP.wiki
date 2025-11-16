@@ -47,7 +47,7 @@ Complete list of user stories organized by feature area.
 - As a user, I want to be able to create a team so that I have a group of people that I who would enjoy playing with me again. 
 - As a team member, I want to invite other people to the team so that people I know can join my team.
 - As a team member, I want to communicate with other members of the team through a team chat so that.
-- As a team member, I want to be able to leave the team so that 
+- As a team member, I want to be able to leave the team so that I am no longer part of that group.
 - As a team leader, I want to manage who is in my team so that I can ensure only the correct members are part of it.
 - As a team leader, I want to be able to change my team details so that the team stays updated.
 
