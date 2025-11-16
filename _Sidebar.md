@@ -1,9 +1,9 @@
 #### **Architecture & Development**
-- [System Architecture](./Backend)
-- [Database Schema](./Frontend)
+- [System Architecture](./Architecture)
+- [Database Schema](./Database-Schema)
 ---
 #### **Design & UX**
-- [UI Mockups](./UI-Wireframes)
+- [UI Mockups](./UI‐Mockups)
 ---
 #### **Product & Planning**
 - Iterations
