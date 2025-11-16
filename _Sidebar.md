@@ -13,7 +13,7 @@
   - [Iteration 4](./Iterations-4)
 - [User Stories](./User-Stories)
 - CI/CD
-  - [Tests](./Tests)
+  - Tests
     - [Iteration 1](./Tests#iteration-1)
     - [Iteration 2](./Tests#iteration-2)
     - [Iteration 3](./Tests#iteration-3)
