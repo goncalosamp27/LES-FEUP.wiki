@@ -36,6 +36,7 @@ Complete list of user stories organized by feature area.
 - As a user, I want to see nearby matches so that I can choose a game close to my location.  
 - As a user, I want to search for players nearby so that I can invite others to complete a match.  
 - As a user, I want to view the match status (pending, confirmed, completed) so that I know the game's current stage.
+- As a user, I want to view the match details (time, date, location) so that I know where and when the match is happening.
 - As a user, I want to view who is participating in this match so that I know who I could be playing with.
 - As a match participant, I want to chat with participants in a match so that we can coordinate details before the game.  
 - As a match participant, I want to share my live location via chat so that others can find the match location easily.  
