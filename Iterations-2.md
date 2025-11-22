@@ -53,7 +53,10 @@ Key deliveries include a complete team management system with privacy controls, 
 ## Planned vs Delivered Features
 
 ### Planned (Start of Sprint)
-<img width="1037" height="785" alt="image" src="https://github.com/user-attachments/assets/aa91e4f5-58a7-42b4-b9d1-f3157fe0c37a" />
+<img width="1430" height="705" alt="Captura de ecrã 2025-11-22 100413" src="https://github.com/user-attachments/assets/95db408d-53c3-4554-acff-53ff3541683f" />
+
+### Planned (End of Sprint)
+<img width="1434" height="710" alt="Captura de ecrã 2025-11-22 100503" src="https://github.com/user-attachments/assets/008e3e1c-4771-4f70-8e92-b106e60e4629" />
 
 ### Not Completed (Moved to Iteration 3)
 - S-011: Search Registered Players
