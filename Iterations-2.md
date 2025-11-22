@@ -153,4 +153,4 @@ Key deliveries include a complete team management system with privacy controls, 
 - [Product Vision](Product-Vision) - Product goals
 - [User Stories](User-Stories) - Feature requirements
 - [Architecture](Architecture) - System architecture
-- [Iteration 1](- Iteration-1)
+- [Iteration 1](Iteration-1) - Iteration 1
