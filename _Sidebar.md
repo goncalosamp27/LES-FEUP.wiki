@@ -8,9 +8,9 @@
 #### **Product & Planning**
 - Iterations
   - [Iteration 1](./Iteration-1)
-  - [Iteration 2](./Iterations-2)
-  - [Iteration 3](./Iterations-3)
-  - [Iteration 4](./Iterations-4)
+  - [Iteration 2](./Iteration-2)
+  - [Iteration 3](./Iteration-3)
+  - [Iteration 4](./Iteration-4)
 - [User Stories](./User-Stories)
 - CI/CD
   - Tests
