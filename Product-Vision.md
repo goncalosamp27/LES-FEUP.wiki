@@ -1,5 +1,3 @@
-# Product Vision
-
 ## Product Vision Board
 
 | **Section** | **Description** |
