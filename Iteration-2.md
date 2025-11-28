@@ -55,7 +55,7 @@ Key deliveries include a complete team management system with privacy controls, 
 ### Planned (Start of Sprint)
 <img width="1342" height="715" alt="image" src="https://github.com/user-attachments/assets/6147448c-fcbb-4490-b0d2-7e8fb3893731" />
 
-### Planned (End of Sprint)
+### Delivered (End of Sprint)
 <img width="1346" height="714" alt="image" src="https://github.com/user-attachments/assets/ee1ef684-bb79-47f0-9d6e-b3f72e154949" />
 
 ### Not Completed (Moved to Iteration 3)
