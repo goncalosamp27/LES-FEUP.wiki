@@ -61,13 +61,23 @@ Complete list of user stories organized by feature area.
 
 ---
 
-## 7. Notifications & Reminders
+## 7. Friends
+- As a user, I want to add another user as a friend, so that I can easily find and interact with them in the future.
+- As a user, I want to accept or reject a friend request, so that I can control who appears in my friends list.
+- As a user, I want to see a list of all my friends, so that I can quickly navigate to their profiles and matches.
+- As a user, I want to remove a friend from my friends list, so that I can stop being connected with that person.
+
+---
+
+## 8. Notifications & Reminders
 - As a user, I want to receive notifications when someone invites me to a match so that I can respond quickly.  
 - As a user, I want to receive notifications when someone invites me to a team so that I can respond quickly.  
 - As a user, I want to receive notifications when someone sends me a chat message so that I can read and respond quickly.  
 - As a match participant, I want to receive reminders before a scheduled match so that I don't forget to attend the match.  
 - As a match participant, I want to be notified if a match is canceled so that I can adjust my plans.  
 - As a match creator, I want to be reminded to confirm the match so that I can confirm that the match will really happen.
+- As a user, I want to be notified when I receive a new friend request, so that I can respond to it in a timely manner.
+- As a user, I want to be notified when someone accepts my friend request, so that I know we are now friends.
 
 ---
 
