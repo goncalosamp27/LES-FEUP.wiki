@@ -78,6 +78,7 @@ Complete list of user stories organized by feature area.
 - As a match creator, I want to be reminded to confirm the match so that I can confirm that the match will really happen.
 - As a user, I want to be notified when I receive a new friend request, so that I can respond to it in a timely manner.
 - As a user, I want to be notified when someone accepts my friend request, so that I know we are now friends.
+- As a user, I want to be notified when a friend creates a match I can join, so that I do not miss an oportunities to play together.
 
 ---
 
