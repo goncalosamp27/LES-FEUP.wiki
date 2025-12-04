@@ -13,45 +13,65 @@
 
 ## Detailed Vision Breakdown
 
-### 1. Needs & Pain Points Analysis
+### 1. Stakeholders & Target Audience
+*Identifying who drives the platform's success.*
+
+To build a thriving ecosystem, MatchBy addresses the needs of distinct stakeholder groups, ensuring value flows between them.
+
+#### 1.1 The Casual Player (Primary)
+*Seeking flexibility and fun.*
+
+These individuals want to play sports but cannot commit to rigid league schedules. They value spontaneity and ease of access. Their primary motivation is social connection and physical activity without the administrative headache.
+
+#### 1.2 The Amateur Athlete (Primary)
+*Seeking competition and consistency.*
+
+These users are focused on skill improvement and regular practice. They require reliable opponents, structured rules, and a system that tracks performance. They drive the recurring usage of the platform.
+
+#### 1.3 The Organizer (Enabler)
+*The bridge builders of the community.*
+
+Often a player themselves, the organizer takes on the burden of logistics. They are the power users who create matches, invite others, and ensure the game actually happens. MatchBy creates specific tools to reduce their workload.
+
+### 2. Needs & Pain Points Analysis
 *Understanding the barriers that prevent people from playing.*
 
 Active individuals frequently encounter significant friction when trying to organize or join sports activities. This friction often leads to abandoned plans and a sedentary lifestyle, despite the desire to play. The current landscape relies heavily on fragmented tools not designed for this purpose.
 
-#### 1.1 The Fragmentation Problem
+#### 2.1 The Fragmentation Problem
 *Siloed communities lead to missed connections.*
 
 Currently, players rely on a mix of WhatsApp groups, Facebook community posts, and sporadic text messages. This decentralization results in missed opportunities, as information is siloed and rarely reaches the full pool of potential local players. A player might want a game of tennis but has no way of knowing that someone two blocks away is looking for a partner.
 
-#### 1.2 Coordination Fatigue
+#### 2.2 Coordination Fatigue
 *The administrative burden of organizing.*
 
 The administrative burden of organizing a simple 5-a-side football match can be overwhelming. Organizers often spend hours chasing RSVPs, negotiating times that work for everyone, and handling last-minute cancellations. This "coordination chaos" acts as a major deterrent for would-be organizers, reducing the overall number of matches happening in a community.
 
-#### 1.3 Trust and Reliability Deficit
+#### 2.3 Trust and Reliability Deficit
 *The uncertainty of playing with strangers.*
 
 In open or semi-open groups, there is a lack of accountability. Players may commit to a game and simply not show up, ruining the experience for everyone else. Without a centralized system to track behavior or skill levels, new players are often viewed with skepticism, making it harder for newcomers to break into existing circles.
 
-### 2. Product Solution & Value Proposition
+### 3. Product Solution & Value Proposition
 *Bridging the gap between impulse and action.*
 
 MatchBy is designed to be the definitive digital ecosystem for amateur sports. It bridges the gap between the *impulse* to play and the *reality* of stepping onto the field.
 
-#### 2.1 The Centralized Connection Hub
+#### 3.1 The Centralized Connection Hub
 *One platform for all sports interactions.*
 
 MatchBy eliminates the silos by creating a single, unified marketplace for sports matches. It connects isolated players to local sports communities, ensuring that no one misses a game simply because they didn't have the right phone number. It democratizes access to play, allowing a newcomer in a city to find a game as easily as a local veteran.
 
-#### 2.2 Adaptive & Inclusive Environment
+#### 3.2 Adaptive & Inclusive Environment
 *Catering to both casual and competitive players.*
 
 Whether the user is looking for a high-intensity competitive league practice or a casual Sunday afternoon kickabout, the product adapts. The system supports "seriousness" levels, ensuring that competitive players find challenging opponents while casual players find a relaxed atmosphere.
 
-### 3. Key Features
+### 4. Key Features
 *The core tools that enable the vision.*
 
-#### 3.1 Smart Match Discovery
+#### 4.1 Smart Match Discovery
 *Finding the right game, right now.*
 
 The core discovery engine allows users to effortlessly find games that fit their specific constraints.
@@ -62,7 +82,7 @@ This allows for spontaneous discovery—"Is there a basketball game happening at
 ##### Granular Filtering
 Users can filter not just by sport, but by skill level ensuring comfortable and appropriate matchups for everyone.
 
-#### 3.2 Streamlined Game Creation
+#### 4.2 Streamlined Game Creation
 *From idea to kickoff in under 60 seconds.*
 
 The creation flow is designed to be frictionless, taking an organizer from "I want to play" to "Match Created" in under 60 seconds.
@@ -70,7 +90,7 @@ The creation flow is designed to be frictionless, taking an organizer from "I wa
 ##### Privacy Controls
 Matches can be set to "Public" (broadcast to the local community), "Private" (invite-only).
 
-#### 3.3 Context-Aware Communication
+#### 4.3 Context-Aware Communication
 *Keeping the conversation relevant.*
 
 Communication is tightly coupled with the event itself, preventing the noise of generic messaging apps.
@@ -78,7 +98,7 @@ Communication is tightly coupled with the event itself, preventing the noise of 
 ##### Event-Scoped Chat
 A dedicated chat room is automatically provisioned for each match instance.
 
-#### 3.4 Reputation & Fair Play System
+#### 4.4 Reputation & Fair Play System
 *Building a trusted community.*
 
 This system creates a self-policing community where good behavior is rewarded.
@@ -86,10 +106,10 @@ This system creates a self-policing community where good behavior is rewarded.
 ##### Ratings
 Post-match, players rate other players (on behaviour).
 
-### 4. Business Goals & Strategic Outlook
+### 5. Business Goals & Strategic Outlook
 *Defining success and sustainability.*
 
-#### 4.1 Monetization Strategy
+#### 5.1 Monetization Strategy
 *Balancing growth with revenue.*
 
 The initial phase focuses on user acquisition, with monetization layers introduced as value proves itself.
@@ -103,7 +123,7 @@ Targeted at power users, offering advanced analytics (win/loss tracking), ad-fre
 ##### B2B Venue Integration
 A future revenue stream involves partnering with sports facilities to offer direct booking within the app, taking a commission on court rentals and pitch fees.
 
-#### 4.2 Community & Growth Metrics
+#### 5.2 Community & Growth Metrics
 *Measuring health and engagement.*
 
 Success is defined by the vibrancy and safety of the ecosystem.
