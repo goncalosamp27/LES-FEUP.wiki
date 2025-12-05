@@ -86,7 +86,7 @@ Complete list of user stories organized by feature area.
 
 ## 8. Tournaments & Leagues
 
-- [S-XX: As a user, I want to create a sports tournament or league so that I can easily organize teams, matches and standings in one place.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+- [S-55: As a user, I want to create a sports tournament or league so that I can easily organize teams, matches and standings in one place.](https://github.com/MESW-LES-2025/MatchBy/issues/105)
 - [S-XX: As a tournament / league organizer I want to be able to select the number of participating teams, the location where and the date when each match will be held, so that the teams know all necessary information to join the tournament / league.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
 - [S-XX: As a tournament / league organizer I want to update match results so that the standings are automatically recalculated and always reflect real-world outcomes.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
 - [S-XX: As a tournament/league organizer, I want to invite teams to my tournament / league so that more teams become aware of it and its visibility increases.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
