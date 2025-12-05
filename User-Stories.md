@@ -65,7 +65,7 @@ Complete list of user stories organized by feature area.
 - [S-XX: As a team leader, I want to manage who is in my team so that I can ensure only the correct members are part of it.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
 - [S-034: As a team owner, I want to edit my team's information so that I can keep team details updated.](https://github.com/MESW-LES-2025/MatchBy/issues/73)
 - [S-035: As a team owner, I want to configure team privacy (public or private) so that I can control who can find and join the team.](https://github.com/MESW-LES-2025/MatchBy/issues/74)
-- [S-XX: As a team leader, I wanto to be able to join matches as a team, so that I can register my team members for a match.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+- [S-XX: As a team leader, I want to be able to join matches as a team, so that I can register my team members for a match.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
 
 ---
 
