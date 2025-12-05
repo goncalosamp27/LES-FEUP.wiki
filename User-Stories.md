@@ -84,15 +84,15 @@ Complete list of user stories organized by feature area.
 
 ---
 
-## 8. Tournaments & Leagues
+## 8. Competitions (Tournaments & Leagues)
 
 - [S-55: As a user, I want to create a sports tournament or league so that I can easily organize teams, matches and standings in one place.](https://github.com/MESW-LES-2025/MatchBy/issues/105)
-- [S-56: As a tournament / league organizer I want to update match results so that the standings are automatically recalculated and always reflect real-world outcomes.](https://github.com/MESW-LES-2025/MatchBy/issues/106)
-- [S-57: As a tournament / league organizer, I want to invite teams to my tournament / league so that more teams become aware of it and its visibility increases.](https://github.com/MESW-LES-2025/MatchBy/issues/108)
+- [S-56: As a competition organizer I want to update match results so that the standings are automatically recalculated and always reflect real-world outcomes.](https://github.com/MESW-LES-2025/MatchBy/issues/106)
+- [S-57: As a competition organizer, I want to invite teams to my tournament / league so that more teams become aware of it and its visibility increases.](https://github.com/MESW-LES-2025/MatchBy/issues/108)
 - [S-58: As a general user, I want to be able to find tournaments and leagues so that I can easily discover competitions that might interest me.](https://github.com/MESW-LES-2025/MatchBy/issues/109)
 - [S-59: As a team leader, I want to be able to join tournaments and leagues so that my team can participate in the competition.](https://github.com/MESW-LES-2025/MatchBy/issues/110)
 - [S-60: As a team leader, I want to be able to leave a tournament/league so that my team is no longer registered in that competition.](https://github.com/MESW-LES-2025/MatchBy/issues/111)
-- [S-XX: As a tournament / league organizer I want to be able to cancel the tournament so that it is no longer active and participating teams are informed of the cancellation.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+- [S-61: As a competition organizer I want to be able to cancel the tournament so that it is no longer active and participating teams are informed of the cancellation.](https://github.com/MESW-LES-2025/MatchBy/issues/112)
 
 ---
 
