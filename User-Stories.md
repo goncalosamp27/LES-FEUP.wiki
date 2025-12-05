@@ -83,7 +83,20 @@ Complete list of user stories organized by feature area.
 
 ---
 
-## 8. Notifications & Reminders
+## 8. Tournaments & Leagues
+
+-[S-XX: As a user, I want to create a sports tournament or league so that I can easily organize teams, matches and standings in one place.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+-[S-XX: As a tournament / league organizer I want to be able to select the number of participating teams, the location where and the date when each match will be held, so that the teams know all necessary information to join the tournament / league.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+-[S-XX: As a tournament / league organizer I want to update match results so that the standings are automatically recalculated and always reflect real-world outcomes.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+-[S-XX: As a tournament/league organizer, I want to invite teams to my tournament / league so that more teams become aware of it and its visibility increases.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+-[S-XX: As a general user, I want to be able to find tournaments and leagues so that I can easily discover competitions that might interest me.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+-[S-XX: As a team leader, I want to be able to join tournaments and leagues so that my team can participate in the competition.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+-[S-XX: As a team leader, I want to be able to leave a tournament/league so that my team is no longer registered in that competition.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+-[S-XX: As a tournament / league organizer I want to be able to cancel the tournament so that it is no longer active and participating teams are informed of the cancellation.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
+
+---
+
+## 9. Notifications & Reminders
 - [S-018: As a user, I want to receive notifications when someone invites me to a match so that I can respond quickly.](https://github.com/MESW-LES-2025/MatchBy/issues/24)
 - [S-XX: As a user, I want to receive notifications when someone invites me to a team so that I can respond quickly.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
 - [S-XX: As a user, I want to receive notifications when someone sends me a chat message so that I can read and respond quickly.](https://github.com/MESW-LES-2025/MatchBy/issues/XX)
@@ -98,7 +111,7 @@ Complete list of user stories organized by feature area.
 
 ---
 
-## 9. General & Support
+## 10. General & Support
 
 - [S-028: As a user, I want to access a "Contact" page and send a message so that I can easily get in touch with the team.](https://github.com/MESW-LES-2025/MatchBy/issues/60)
 - [S-036: As a user, I want to read an About Us page so that I can understand the purpose and team behind the application.](https://github.com/MESW-LES-2025/MatchBy/issues/75)
