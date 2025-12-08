@@ -30,7 +30,8 @@ Enhance social features by implementing friend management, search functionality 
 ## Sprint Review
 
 ### Video/Screencast Demo
-[To be added]
+
+https://github.com/user-attachments/assets/40c631e1-474c-4b51-87e0-eb6fa106e7a0
 
 ---
 
