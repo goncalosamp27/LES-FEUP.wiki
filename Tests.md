@@ -11,3 +11,9 @@ This coverage report demonstrates the current state of automated unit testing ac
 ![Unit Test Coverage](https://github.com/user-attachments/assets/4b0acfed-2a9f-4802-9588-8d45ce11152e)
 
 This coverage report demonstrates the current state of automated unit testing across the project. With 865 test cases implemented, the suite has achieved a 25% code coverage rate. The test distribution spans across multiple components and services, providing validation for critical functionality while identifying areas for future test expansion.
+
+## Iteration-4
+
+![Unit Test Coverage](https://github.com/user-attachments/assets/4b0acfed-2a9f-4802-9588-8d45ce11152e)
+
+This coverage report demonstrates the current state of automated unit testing across the project. With 865 test cases implemented, the suite has achieved a 25% code coverage rate. The test distribution spans across multiple components and services, providing validation for critical functionality while identifying areas for future test expansion.
