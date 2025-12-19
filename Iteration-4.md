@@ -29,14 +29,12 @@ Existing acceptance tests were extended and completed for user stories **up to a
 
 ### Acceptance Testing
 - Existing acceptance tests were **extended and refined** for user stories **from S-001 to S-044**  
-- Missing acceptance test checks were completed and properly referenced in the corresponding GitHub issues  
+- Some missing acceptance test checks were completed 
 
 ### Documentation Improvements
-The following documentation issues were addressed:
-- Fixed broken links from user stories to mockups  
+The following documentation issues were addressed: 
 - Updated unit test coverage references to reflect the correct iteration  
-- Improved acceptance test documentation and traceability  
-- Added missing access credentials for staging and production environments  
+- Improved acceptance test documentation and traceability   
 
 ---
 
@@ -45,7 +43,6 @@ The following documentation issues were addressed:
 ### Code & Documentation
 - **Release Tag:** `v4.0.0`
 - Extended acceptance test documentation (S-001 to S-044)
-- Corrected user story mockup links
 - Updated unit test coverage references
 - Improved deployment and access documentation
 
