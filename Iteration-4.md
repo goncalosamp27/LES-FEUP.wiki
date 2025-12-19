@@ -21,7 +21,7 @@ N/A – This iteration focused on testing and documentation improvements rather 
 ## Results Summary
 
 Iteration 4 focused on **quality assurance and documentation refinement**.  
-Existing acceptance tests were extended and completed for user stories **up to and including S-044**, and documentation issues identified by the teacher were corrected to improve clarity, consistency, and accessibility.
+Existing acceptance tests were extended and completed for user stories **up to and including S-044**, and documentation issues identified during project evaluation were corrected to improve clarity, consistency, and accessibility.
 
 ---
 
