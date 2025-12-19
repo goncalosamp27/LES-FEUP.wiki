@@ -109,7 +109,7 @@ These items were not planned or implemented in this iteration and represent pote
 - [Product Vision](Product-Vision) – Product goals  
 - [User Stories](User-Stories) – Feature requirements  
 - [Architecture](Architecture) – System architecture  
-- [Tests – Iteration 4](./Tests#iteration-2./#iteration4) – Acceptance Test Report for Iteration 4  
+- [Tests – Iteration 4](./Tests#iteration4) – Acceptance Test Report for Iteration 4  
 - [Iteration 1](Iteration-1) – Sprint Review for Iteration 1  
 - [Iteration 2](Iteration-2) – Sprint Review for Iteration 2  
 - [Iteration 3](Iteration-3) – Sprint Review for Iteration 3  
