@@ -7,7 +7,7 @@
 | **Needs** | Active people who want to play sports struggle to find others, schedule games, and manage logistics. <br><br>**Pain Points:** <br>• Hard to find players nearby <br>• Poor coordination on time, location, and rules <br>• No central place to manage invitations and chat |
 | **Product** | A platform that connects people who want to play sports, making it easy to create, find, and join games nearby. <br>Centralizes everything (players, time, and location) to remove coordination hassle. |
 | **Key Features** | • **Smart Match Discovery:** Location-based games and player search <br>• **Easy Game Creation:** Set up matches in seconds <br>• **Integrated Chat & Notifications:** Seamless coordination <br>• **Reputation & Fair Play System:** Ratings and feedback for trust |
-| **Business Goals** | **Social Impact:** Promote physical activity, strengthen local communities, foster inclusion, and build a trusted environment. <br>**User Growth & Engagement:** Build a recurring, active user base and encourage local networks. <br>**Monetization:** Introduce premium plans and venue partnerships while keeping the platform inclusive. <br>**Operational Excellence:** Streamline match coordination, maintain fairness and safety, and ensure platform scalability. |
+| **Business Goals** | **Social Impact:** Promote physical activity, strengthen local communities, foster inclusion, and build a trusted environment. <br>**User Growth & Engagement:** Build a recurring, active user base and encourage local networks. |
 
 ---
 
