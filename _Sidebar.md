@@ -1,4 +1,4 @@
-#### ** Project Presentation**
+#### **Project Presentation**
 - [Work Distribution](./WordDistribution)
 - [Video Demo](./PresentationDemo)
 
