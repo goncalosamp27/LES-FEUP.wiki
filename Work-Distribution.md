@@ -1,6 +1,6 @@
 | Name                     | Percentage |
 |--------------------------|------------|
-| Gonçalo Sampaio          | 23%        |
-| Gergely-Vince Agoston    | 23%        |
-| Leonor Pinto             | 23%        |
-| António Santos           | 31%        |
+| Gonçalo Sampaio          | 24%        |
+| Gergely-Vince Agoston    | 24%        |
+| Leonor Pinto             | 24%        |
+| António Santos           | 27%        |
