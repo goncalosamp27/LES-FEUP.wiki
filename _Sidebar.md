@@ -1,6 +1,6 @@
 #### **Project Presentation**
-- [Work Distribution](./WordDistribution)
-- [Video Demo](./PresentationDemo)
+- [Work Distribution](./Work-Distribution)
+- [Video Demo](./Presentation-Demo)
 
 #### **Architecture & Development**
 - [System Architecture](./Architecture)
